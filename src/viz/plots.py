@@ -1,0 +1,1 @@
+"""Static and exploratory visualization utilities for analysis and backtesting."""

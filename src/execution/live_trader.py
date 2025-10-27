@@ -1,0 +1,1 @@
+"""Executes live trades on Kraken using REST API with safety checks."""

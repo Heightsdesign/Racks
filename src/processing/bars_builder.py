@@ -1,0 +1,1 @@
+"""Aggregates trades into OHLCV bars and computes delta/CVD."""

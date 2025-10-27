@@ -1,0 +1,1 @@
+"""Parameter optimization for strategy thresholds and window sizes."""

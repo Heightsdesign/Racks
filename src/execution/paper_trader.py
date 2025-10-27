@@ -1,0 +1,1 @@
+"""Simulates live trading on streamed data for paper testing."""

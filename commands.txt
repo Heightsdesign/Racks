@@ -1,0 +1,2 @@
+python src\stream\l2_stream.py
+C:\Users\plher\Documents\racks>python src\strategy\backtester.py

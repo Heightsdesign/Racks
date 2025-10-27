@@ -1,0 +1,1 @@
+"""Handles position sizing, risk limits, and kill-switch logic."""
